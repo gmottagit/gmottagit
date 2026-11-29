@@ -1,0 +1,42 @@
+<svg width="1000" height="280" viewBox="0 0 1000 280" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Guilherme Motta - Ciência da Computação, UFRJ">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1000" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#151a26"/>
+    </linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" stroke="#1b2130" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#6366f1"/>
+    </linearGradient>
+    <filter id="glow" filterUnits="userSpaceOnUse" x="600" y="0" width="400" height="280">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+  </defs>
+
+  <rect width="1000" height="280" rx="14" fill="url(#bg)"/>
+  <rect width="1000" height="280" rx="14" fill="url(#grid)"/>
+  <rect x="0.5" y="0.5" width="999" height="279" rx="13.5" stroke="#30363d"/>
+
+  <text x="56" y="52" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#6e7681">gmottagit / README.md</text>
+
+  <text x="56" y="120" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="66" font-weight="800" letter-spacing="-2" fill="#f0f6fc">GUILHERME</text>
+  <text x="56" y="188" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="66" font-weight="800" letter-spacing="-2" fill="#f0f6fc">MOTTA</text>
+  <rect x="318" y="176" width="90" height="6" rx="3" fill="url(#accent)"/>
+
+  <text x="56" y="236" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#8b949e"><tspan fill="#a78bfa">◆</tspan> Ciência da Computação · UFRJ <tspan fill="#3d444d">/</tspan> IA · Software · Hackathons</text>
+
+  <g>
+    <rect x="640" y="40" width="320" height="200" rx="6" stroke="#30363d" stroke-width="3"/>
+    <path d="M680 40V80 M640 120H720 M720 120V200 M800 40V140 M760 160H840 M840 40V120 M840 160V200 M780 200H840 M880 40V80 M880 80H960 M920 120V160 M680 160V240 M640 200H680 M920 200V240"
+          stroke="#3d444d" stroke-width="3" stroke-linecap="round"/>
+    <path d="M660 60V100H700V60H780V140H740V220H860V100H900V180H940V220"
+          stroke="#8b5cf6" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity="0.65" filter="url(#glow)"/>
+    <path d="M660 60V100H700V60H780V140H740V220H860V100H900V180H940V220"
+          stroke="url(#accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="660" cy="60" r="6" fill="#a78bfa"/>
+    <circle cx="940" cy="220" r="6" fill="#3fb950"/>
+  </g>
+</svg>
