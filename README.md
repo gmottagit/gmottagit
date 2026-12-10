@@ -5,6 +5,8 @@
 
 Estudante de **Ciência da Computação na UFRJ** e bolsista de Iniciação Científica no **Laboratório do Futuro**. Meus projetos giram em torno de **IA aplicada** (RAG com LLMs, machine learning sobre dados da NASA) e **algoritmos** (busca em grafos, geração procedural).
 
+**🌐 [Meu site pessoal](https://gmottagit.github.io/)**
+
 **Agora**
 
 - Bolsista de Iniciação Científica no **Laboratório do Futuro**
